@@ -1,4 +1,3 @@
-# Process Flow
 This shows the work-flow for how P2PP works.
 1. Object is sliced in Slic3r
 2. Sliced object gcode is saved in a temporary (when using send to printer) or the user specified location (when using export).
