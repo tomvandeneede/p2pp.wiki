@@ -1,7 +1,7 @@
-#Introduction
+# Introduction
 Getting the right purge length is crucial for successful prints without "rogue lines" or colour bleeding. Traditionally we've used a "Test Print" block to muck around with trying to find the right length. My approach is a little different and so far has worked very well to get me great prints every time. 
 
-#The process
+# The process
 My process is a simple one and can be done outside of Palettes splicing. For ease of reference, I'll refer to the two filaments as "A" and "Z". The goal is to figure out the purge length required to transition from A to Z. 
 
 1) Preheat your nozzle for the hotter of the two filaments we're looking to determine the purge for. While your at it raise your Z up so you can see the nozzle and whats going on. 
