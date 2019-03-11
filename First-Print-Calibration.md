@@ -1,0 +1,67 @@
+# Introduction
+Undoubtedly, the first print calibration is vital for your success in printing with Palette2. If this is not done correctly and accurately, you'll have a very difficult time ahead. 
+
+The first print sets the loading offset. It's what Palette2 uses to determine the distance from the extruder gears to the nozzle. This length is added to the Palette2's current outgoing filament tube in order to figure out the total length from the Palette2 scroll wheel to the tip of the nozzle.
+
+# General tips
+* Calibration of your E Steps is Crucial - https://mattshub.com/2017/04/19/extruder-calibration/
+* Calibration of EACH AND EVERY FILAMENT SPOOL Extrusion Ratio is Crucial (Regardless of brand, colour or even if it's the same brand and colour! They can all differ)
+* Splice tuning is crucial, unless you like failed prints and filament jams. 
+* The USB Connector on the Palette2 end is VERY fragile. Don't use it as a clothes-line. If you need to unplug the USB cable, do it from the Raspberry Pi/Canvas Hub/PC Side.
+
+# Crucial information for success
+**Before you proceed, I cannot stress these points enough:**
+1) DO NOT RUSH AHEAD
+2) DO NOT PRESS NEXT BEFORE YOU'VE COMPLETED THE TASK ON THE SCREEN
+3) CALIBRATE EXTRUDER E-STEPS
+4) CALIBRATE EXTRUSION RATIO(s) FOR YOUR FILAMENT
+5) DISABLE AUTO FILAMENT LOAD on your printer. You'll **NEVER** be able to calibrate with it on.
+
+# The process
+Read "Crucial information for success", twice. Proceed only after this is completed.
+
+## Preliminary instructions
+If you've come here because you've already tried and failed, These are the steps I recommend:
+1. Factory Default your Palette 2: Settings -> Preferences -> Reset to Factory Defaults
+2. Unplug the USB Cable for Palette2 from Raspberry Pi/PC/Canvas Hub
+3. Power Cycle Palette2 (Turn Off Wait 5+seconds, Turn On)
+4. Return USB Cable
+6. When asked, ensure you enter the correct length for the out-going tube.
+7. Calibrate Palette: Settings -> Calibrate Palette. When Calibrating Palette you will be asked to Pull the filament a few times during the process. Its crucial that you pull **VERY** slowly, that you **DO NOT RUSH** and when you've pulled the filament and it's hit the buffer switch that you **STOP PULLING IMMEDIATELY**. Only pull the filament again when asked.
+
+## First print calibration
+1. Start the print as you normally would. You should get the "First Print" wizard on the Palette2 Screen.
+2. Clear the Output as requested - Press Next
+3. Load the filaments as requested
+4. You should now be at the screen where it asks you to load Clear filament. **Remain on this screen until my instructions tell you to proceed**.
+5. Pre-heat your hotend. Load White, clear or the complete opposite colour to any of the colours in your first print into your extruder.
+6. Extrude this filament all the way into the nozzle and extrude at least 5cm of filament. Remove the wasted extruded filament.
+7. Eject the filament from the hot end normally. **DO NOT** cold pull, eject it normally.
+8. Palette2 should have finished making filament at this stage.
+9. Press NEXT on the Palette2 Screen to proceed past the "Load clear" screen.
+10. You should now be at the "Load Filament into the extruder Gears" screen. It means exactly as it says. If you have Auto Filament load enabled, you're going to have a very hard time at this step. You need to disable that feature (You read the instructions above, right?). You want to load the filament into the gears so that the extruder gears have JUST grabbed the filament. It should look like this:
+```
+        |                |
+YES:   O|O       NO:    O|O
+                         |
+                         |
+```
+11. Once you've confirmed you've not over-loaded your filament, you can press Next/Continue.
+12. Clip the Outgoing tube into the Extruder as instructed and press Next/Continue.
+13. The next step is to slowly jog the filament so that it is feeding down into the nozzle. At this step, Palette2 is measuring the distance from the extruder gears to the nozzle. You must **STOP** when you see **ANY** sign of the new filament.
+> Jog the filament 1-2mm at a time and wait a second or so to see if there is any filament extruded. Keep doing this until you start to see the light/white/clear filament starting to extrude. 
+Slow down jogging to .1 - 1mm at a time. Stop **immediately** when you see the colour change. This image shows you roughly what you're looking for, however I believe it's a bit fast and should've been stopped a little bit earlier.
+
+![](https://support.mosaicmfg.com/hc/article_attachments/360018733714/2zYpxjTwzUG3mCUAjKrTlg.gif)
+
+14. Press Next and follow the remainder of the steps on the screen to start your print.
+
+That should be it! your Palette should be calibrated for your printer!
+
+# Further Troubleshooting
+If you're still having trouble, head over to:
+https://support.mosaicmfg.com/hc/en-us/articles/360014656533-Calibration-Print-Troubleshooting
+or
+https://support.mosaicmfg.com/hc/en-us/articles/360012678493-Calibration-Print-with-CANVAS-Hub-OctoPrint-CANVAS-Plugin
+
+
