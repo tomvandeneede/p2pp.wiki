@@ -17,10 +17,10 @@ My process is a simple one and can be done outside of Palettes splicing. For eas
 
 ## Math time!
 1. Take the length you used in step 6 above and subtract the length you measured in step 9. 
-`` E.g. 150 - 100 = 50
+`E.g. 150 - 100 = 50`
 2. Add 30% for a error buffer (This can be later decreased when you're confident)
-`` 50 x 1.3 = 65
+` 50 x 1.3 = 65
 3. For Slic3r, remember the values are in mm3. We need to multiply this value by ~2.4
-`` 65 x 2.4 = 156
+` 65 x 2.4 = 156
 4. This value is what should be used in the "Loaded" box when swapping from filament A to Filament Z.
 
