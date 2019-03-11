@@ -3,19 +3,15 @@ Undoubtedly, the first print calibration is vital for your success in printing w
 
 The first print sets the loading offset. It's what Palette2 uses to determine the distance from the extruder gears to the nozzle. This length is added to the Palette2's current outgoing filament tube in order to figure out the total length from the Palette2 scroll wheel to the tip of the nozzle.
 
-# General tips
-* Calibration of your E Steps is Crucial - https://mattshub.com/2017/04/19/extruder-calibration/
-* Calibration of EACH AND EVERY FILAMENT SPOOL Extrusion Ratio is Crucial (Regardless of brand, colour or even if it's the same brand and colour! They can all differ)
-* Splice tuning is crucial, unless you like failed prints and filament jams. 
-* The USB Connector on the Palette2 end is VERY fragile. Don't use it as a clothes-line. If you need to unplug the USB cable, do it from the Raspberry Pi/Canvas Hub/PC Side.
-
 # Crucial information for success
 **Before you proceed, I cannot stress these points enough:**
 1) DO NOT RUSH AHEAD
 2) DO NOT PRESS NEXT BEFORE YOU'VE COMPLETED THE TASK ON THE SCREEN
-3) CALIBRATE EXTRUDER E-STEPS
-4) CALIBRATE EXTRUSION RATIO(s) FOR YOUR FILAMENT
+3) CALIBRATE EXTRUDER E-STEPS - https://mattshub.com/2017/04/19/extruder-calibration/
+4) CALIBRATE EXTRUSION RATIO(s) FOR YOUR FILAMENT - also https://mattshub.com/2017/04/19/extruder-calibration/
 5) DISABLE AUTO FILAMENT LOAD on your printer. You'll **NEVER** be able to calibrate with it on.
+6) Splice tuning is crucial, unless you like failed prints and filament jams. 
+7) The USB Connector on the Palette2 end is VERY fragile. Don't use it as a clothes-line. If you need to unplug the USB cable, do it from the Raspberry Pi/Canvas Hub/PC Side.
 
 # The process
 Read "Crucial information for success", twice. Proceed only after this is completed.
