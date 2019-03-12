@@ -1,7 +1,14 @@
 # Introduction
 Undoubtedly, the first print calibration is vital for your success in printing with Palette2. If this is not done correctly and accurately, you'll have a very difficult time ahead. 
 
-The first print sets the loading offset. It's what Palette2 uses to determine the distance from the extruder gears to the nozzle. This length is added to the Palette2's current outgoing filament tube in order to figure out the total length from the Palette2 scroll wheel to the tip of the nozzle.
+The first print calibration is done per printer profile which is assigned a unique value called the PrinterID. The PrinterID is sent to the Palette2 via GCODE when you start a print. This in turn instructs Palette2 to recall calibration data from your printer profile to be reused in the new print.
+
+### Loading offset "LO"
+The value Palette2 uses to determine the exact distance from the extruder gears and all the way down to the tip of the nozzle.
+
+### Historical Modifier "HM"
+A percentage of drift from pings/pongs and saved calibration data from successful prints.
+
 
 # Crucial information for success
 **Before you proceed, I cannot stress these points enough:**
