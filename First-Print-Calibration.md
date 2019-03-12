@@ -3,6 +3,9 @@ Undoubtedly, the first print calibration is vital for your success in printing w
 
 The first print calibration is done per printer profile which is assigned a unique value called the PrinterID. The PrinterID is sent to the Palette2 via GCODE when you start a print. This in turn instructs Palette2 to recall calibration data from your printer profile to be reused in the new print.
 
+These values can be found simply by navigating to them via the Palette2 settings screen:
+`Settings -> Preferences -> Printer Profiles`
+
 ### Loading offset "LO"
 The value Palette2 uses to determine the exact distance from the extruder gears and all the way down to the tip of the nozzle.
 
