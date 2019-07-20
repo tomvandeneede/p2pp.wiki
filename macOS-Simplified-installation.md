@@ -6,15 +6,15 @@ The Simplified MAC OSX installation attempts to do away with the need to do term
 
 Instead of downloading using the `Clone and Download` button on the github page, browse through the list of files and click on a file named `p2pp_mac.zip`   
 
-This should open a new page where you are able to download this zip-file to your local PC.
+This should open a new page where you are able to download this zip-file to your local system.
 
 # Installation
 
-Double click the downloaded file.   It will generate a new folder with the p2pp installation.  This folder will be named **p2pp_dist**
+Double click the downloaded file.   It will generate a new folder with the p2pp installation.  This folder will be named **p2pp_dist**.  You can now move this folder to the destination where you want it installed (or you just leave it in the downloads folder as many do...).
 
-If you look in the folder you will notice that the p2pp.sh has disappeared but a new file called p2pp.command is there to replace it
+If you look in the folder you will notice that the _p2pp.sh_ has disappeared but a new file called _p2pp.command_ is there to replace it
 
-If you double click on this file, 2 windows will open, one is a terminal window and the other is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command.  Is includes the correct complete reference to the post processing script.  There is a second terminal window that you will have to click away after the p2pp window closes.
+If you double click on _p2pp.commmand_, **2** _The first one is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window.  Is includes the correct complete reference to the post processing script._  The second one is a terminal window that you will have to click away after the p2pp window closes.
 
 # PrusaSlicer/Slic3r configuration
 
