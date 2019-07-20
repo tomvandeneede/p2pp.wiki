@@ -1,4 +1,4 @@
-# Purpose
+# Introduction
 
 The Simplified MAC OSX installation attempts to do away with the need to do terminal actions to make scripts executable.  It has been tested on macOS Mojave 10.14.5 but should work with other versions of the OS equally well
 
