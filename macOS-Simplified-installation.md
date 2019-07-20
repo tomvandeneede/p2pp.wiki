@@ -4,7 +4,7 @@ The Simplified MAC OSX installation attempts to do away with the need to do term
 
 # Download
 
-Instead of downloading using the > **Clone and Download** button on the github page, browse through the list of files and click on a file named **p2pp_mac.zip**   
+Instead of downloading using the `**Clone and Download**` button on the github page, browse through the list of files and click on a file named **p2pp_mac.zip**   
 
 This should open a new page where you are able to download this zip-file to your local PC.
 
