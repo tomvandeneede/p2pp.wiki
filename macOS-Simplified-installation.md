@@ -19,6 +19,6 @@ If you double click on this file, 2 windows will open, one is a terminal window 
 # PrusaSlicer/Slic3r configuration
 
 
-Follow the steps n the [Readme file](https://github.com/tomvandeneede/p2pp) page to complete the installation
+Complete the steps in the [Readme file](https://github.com/tomvandeneede/p2pp) to complete the configuration in Slic3r/PrusaSlicer.
 
 Happy printing
