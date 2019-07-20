@@ -14,7 +14,7 @@ Double click the downloaded file.   It will generate a new folder with the p2pp 
 
 If you look in the folder you will notice that the _p2pp.sh_ has disappeared but a new file called _p2pp.command_ is there to replace it
 
-If you double click on _p2pp.commmand_, **2** _The first one is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window.  Is includes the correct complete reference to the post processing script._  The second one is a terminal window that you will have to click away after the p2pp window closes.
+If you double click on _p2pp.commmand_, **2** _The first one is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window.  Is includes the correct complete reference to the post processing script. (you can always repeat this procedure should during the setup of the slicer)_  The second one is a terminal window that you will have to click away after the p2pp window closes.
 
 # PrusaSlicer/Slic3r configuration
 
