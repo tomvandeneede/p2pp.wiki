@@ -16,6 +16,11 @@ If you look in the folder you will notice that the _p2pp.sh_ has disappeared but
 
 If you double click on _p2pp.commmand_, **2** _The first one is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window.  Is includes the correct complete reference to the post processing script. (you can always repeat this procedure should during the setup of the slicer)_  The second one is a terminal window that you will have to click away after the p2pp window closes.
 
+As this is a downloaded application, macOS may prevent you from executing it.   You can also grant an exception for a blocked app by clicking the “Open Anyway” button in the General pane of Security & Privacy preferences. This button is available for about an hour after you try to open the app. (You will only need to do this one time after installation)
+To open this pane, choose **Apple menu > System Preferences, click Security & Privac**y, then click **General**.
+
+To change your security settings, see Protect your Mac from malware.
+
 # PrusaSlicer/Slic3r configuration
 
 
