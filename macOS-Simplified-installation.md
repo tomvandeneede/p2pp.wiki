@@ -12,18 +12,16 @@ This should open a new page where you are able to download this zip-file to your
 
 Double click the downloaded file.   It will generate a new folder with the p2pp installation.  This folder will be named **p2pp_dist**.  You can now move this folder to the destination where you want it installed (or you just leave it in the downloads folder as many do...).
 
-If you look in the folder you will notice that the _p2pp.sh_ has disappeared but a new file called _p2pp.command_ is there to replace it
+Now go into the p2pp_dist folder.   Double click the entry **p2pp.command **that you find in this folder to execute it.
 
-If you double click on _p2pp.commmand_, **2** _The first one is a p2pp status window that contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window.  Is includes the correct complete reference to the post processing script. (you can always repeat this procedure should during the setup of the slicer)_  The second one is a terminal window that you will have to click away after the p2pp window closes.
+> As this is a downloaded application, macOS may prevent you from executing it.   You can also grant an exception for a blocked app by clicking the “Open Anyway” button in the General pane of Security & Privacy preferences. This button is available for about an hour after you try to open the app. (You will only need to do this one time after installation)
+To open this pane, choose **Apple menu > System Preferences, click Security & Privacy**, then click **General**.
 
-As this is a downloaded application, macOS may prevent you from executing it.   You can also grant an exception for a blocked app by clicking the “Open Anyway” button in the General pane of Security & Privacy preferences. This button is available for about an hour after you try to open the app. (You will only need to do this one time after installation)
-To open this pane, choose **Apple menu > System Preferences, click Security & Privac**y, then click **General**.
-
-To change your security settings, see Protect your Mac from malware.
+The application will launch and will open 2 separate windows. The first (smaller) window contains the full path to p2pp.command that you will need during the slicer setup.   After you obtain the information on this window, you can close both windows.
 
 # PrusaSlicer/Slic3r configuration
 
 
-Complete the steps in the [Readme file](https://github.com/tomvandeneede/p2pp) to complete the configuration in Slic3r/PrusaSlicer.
+Complete the steps in the [Readme file](https://github.com/tomvandeneede/p2pp) to complete the configuration in Slic3r/PrusaSlicer.  
 
 Happy printing
