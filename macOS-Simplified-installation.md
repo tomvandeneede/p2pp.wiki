@@ -4,7 +4,7 @@ The Simplified MAC OSX installation attempts to do away with the need to do term
 
 # Download
 
-Download the file `p2pp_mac.zip` from the GitHub Page.  
+Download the file [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/blob/master/p2pp_mac.zip) from the GitHub Page.  
 
 This should open a new page where you are able to download this zip-file to your local system.
 
