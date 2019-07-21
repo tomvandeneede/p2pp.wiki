@@ -19,6 +19,8 @@ To open this pane, choose **Apple menu > System Preferences, click Security & Pr
 
 The application will launch and will open 2 separate windows. The first (smaller) window contains the full path to p2pp.command that you will need during the slicer setup.   After copying this  information, you can close both windows.
 
+The step above is a proof p2pp was installed correctly and you can move to the slicer configuration.
+
 # PrusaSlicer/Slic3r configuration
 
 
