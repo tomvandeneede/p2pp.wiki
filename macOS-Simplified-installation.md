@@ -6,9 +6,6 @@ The Simplified MAC OSX installation attempts to do away with the need to do term
 
 Download the file [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/master/p2pp_mac.zip) from the GitHub Page.  
 
-
-This should open a new page where you are able to download this zip-file to your local system.
-
 # Installation
 
 Double click the downloaded file.   It will generate a new folder with the p2pp installation.  This folder will be named **p2pp_dist**.  You can now move this folder to the destination where you want it installed (or you just leave it in the downloads folder as many do...).
