@@ -17,7 +17,7 @@ Now go into the p2pp_dist folder.   Double click the entry **p2pp.command **that
 > As this is a downloaded application, macOS may prevent you from executing it.   You can also grant an exception for a blocked app by clicking the “Open Anyway” button in the General pane of Security & Privacy preferences. This button is available for about an hour after you try to open the app. (You will only need to do this one time after installation)
 To open this pane, choose **Apple menu > System Preferences, click Security & Privacy**, then click **General**.
 
-The application will launch and will open 2 separate windows. The first (smaller) window contains the full path to p2pp.command that you will need during the slicer setup.   After you obtain the information on this window, you can close both windows.
+The application will launch and will open 2 separate windows. The first (smaller) window contains the full path to p2pp.command that you will need during the slicer setup.   After copying this  information, you can close both windows.
 
 # PrusaSlicer/Slic3r configuration
 
