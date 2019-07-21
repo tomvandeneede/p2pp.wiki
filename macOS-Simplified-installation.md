@@ -8,7 +8,7 @@ Download the file [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/mas
 
 # Installation
 
-Double click the downloaded file.   It will generate a new folder with the p2pp installation.  This folder will be named **p2pp_dist**.  You can now move this folder to the destination where you want it installed (or you just leave it in the downloads folder as many do...).
+Double click the downloaded file.   It will create a new folder with the p2pp installation.  This folder will be named **p2pp_dist**.  You can now move this folder to the destination where you want it installed (or you just leave it in the downloads folder as many do...).
 
 Now go into the p2pp_dist folder.   Double click the file **p2pp.command **that you find in this folder to execute it.
 
