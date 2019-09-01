@@ -4,7 +4,7 @@ The Simplified MAC OSX installation attempts to do away with the need to do term
 
 # Download
 
-Download the file [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/master/p2pp_mac.zip) from the GitHub Page or  [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/dev/p2pp_mac.zip) for the lates development version
+Download the file [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/master/p2pp_mac.zip) from the main GitHub Page or  [`p2pp_mac.zip`](https://github.com/tomvandeneede/p2pp/raw/dev/p2pp_mac.zip) for the lates development version
 
 # Installation
 
