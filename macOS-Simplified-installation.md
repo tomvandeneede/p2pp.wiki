@@ -16,7 +16,7 @@ Now go into the p2pp_dist folder.   Double click the file **p2pp.command **that 
 To open this pane, choose **Apple menu > System Preferences, click Security & Privacy**, then click **General**.
 
 On startup of this file two things will happen.
-1. A p2pp status window will pop up and it contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window. Just copy the text shown in bold characters. 
+1. A p2pp window will pop up and it contains the exact information you need to enter in the Slic3r/PrusaSlicer post processing command window. Just copy the text shown in red. 
 2. A terminal window will pop up. There is no need to do anything in this terminal windows. Just close it when you are done.
 
 If you need to, you can always repeat the above step, should you forget the information provided or maybe moved the installation to another folder.
