@@ -81,11 +81,21 @@ i.e
 ;P2PP MATERIAL_PET_PET_0_0_0
 ```
 ##
+**Extra end filament.**
 
+This is to set how much extra filament to create at the end of the print.
+Normally a setting for bowden printers, but all can use it.
+extraendfilament=length in mm.  The i.e is what i use for my prusa mk3
+
+i.e
 ```
 ;P2PP EXTRAENDFILAMENT=100
 ```
-
+##
+If you would like P2PP to connect to the internet and check for the newest version of P2PP each time it is ran add this code
+```
+;P2PP CHECKVERSION
+```
 
 ### Tips and Tricks
 
