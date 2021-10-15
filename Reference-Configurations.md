@@ -11,15 +11,19 @@
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
 `
 
-Add any of the following lines if you have a Palette 3 printer:
+PALETTE Model specific configuration:
+
 `
+;Add this line if you have a PALETTE 3 printer (4 color version)
 ;P2PP PALETTE3
+;Add this line if you have a PALETTE 3 PRO printer (8 color version)
 ;P2PP PALETTE3_PRO
 `
 
 ### Tips and Tricks
 
-* Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer.  
+* Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
+ 
 
 ## Mini
 ### Startup G-code
