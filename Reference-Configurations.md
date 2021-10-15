@@ -6,6 +6,7 @@
 
 ## MK3(S)
 ### Startup G-code
+
 `
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
 `
@@ -16,6 +17,11 @@
 
 ## Mini
 ### Startup G-code
+
+`
+;P2PP PRINTERPROFILE=<enter your printerprofile id here>
+`
+
 ### Tips and Tricks
 
 # Ender
