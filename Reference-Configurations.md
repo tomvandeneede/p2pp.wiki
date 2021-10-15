@@ -5,12 +5,9 @@
 # Prusa Research
 
 ## MK3(S)
-### Startup G-code
+### Startup G-code (Prusa Slicer "Printer Settings" Tab, Custom G-code menu)
 
 ```
-;P2PP PRINTERPROFILE=<enter your printerprofile id here>
-```
-
 PALETTE Model specific configuration:
 
 ```
@@ -22,6 +19,12 @@ PALETTE Model specific configuration:
 ; Add this line if you have a PALETTE 3 PRO printer (8 color version)
 ;P2PP PALETTE3_PRO
 ```
+
+
+```
+;P2PP PRINTERPROFILE=<enter your printerprofile id here>
+```
+
 
 ### Tips and Tricks
 
