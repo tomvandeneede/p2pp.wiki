@@ -14,10 +14,10 @@
 PALETTE Model specific configuration:
 
 `
-> ;Add this line if you have a PALETTE 3 printer (4 color version)
-> ;P2PP PALETTE3
-> ;Add this line if you have a PALETTE 3 PRO printer (8 color version)
-> ;P2PP PALETTE3_PRO
+;Add this line if you have a PALETTE 3 printer (4 color version)
+;P2PP PALETTE3
+;Add this line if you have a PALETTE 3 PRO printer (8 color version)
+;P2PP PALETTE3_PRO
 `
 
 ### Tips and Tricks
