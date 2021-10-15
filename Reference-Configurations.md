@@ -97,6 +97,57 @@ If you would like P2PP to connect to the internet and check for the newest versi
 ;P2PP CHECKVERSION
 ```
 
+
+These settings go under the layer change window
+
+**Before Layer Change G-code**
+
+```
+;BEFORE_LAYER_CHANGE
+G92 E0.0
+;[layer_z]
+```
+
+
+**After Layer Change G-code**
+```
+;AFTER_LAYER_CHANGE
+;LAYER [layer_num]
+;LAYERHEIGHT [layer_z]
+```
+
+
+
+**Filament Settings** 
+Filament Tab on Prusa Slicer
+Custom G-code - Start G-code
+
+These codes need to go there
+
+```
+;P2PP ENDPURGETOWER
+;P2PP FN=[filament_preset]
+;P2PP FT=[filament_type]
+;P2PP FC=[extruder_colour]
+```
+##
+**Print Settings**
+Print Settings Tab - Output option
+
+Post-processing script 
+
+```
+C:\p2pp\p2pp.exe;
+```
+
+
+
+
+
+
+
+
+
 ### Tips and Tricks
 
 * Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
