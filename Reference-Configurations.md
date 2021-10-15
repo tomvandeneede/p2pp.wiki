@@ -6,7 +6,13 @@
 
 ## MK3(S)
 ### Startup G-code
+`
+;P2PP PRINTERPROFILE=<enter your printerprofile id here>
+`
+
 ### Tips and Tricks
+
+* Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer.  
 
 ## Mini
 ### Startup G-code
