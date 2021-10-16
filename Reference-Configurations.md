@@ -162,4 +162,6 @@ C:\p2pp\p2pp.exe;
 
 ### Tips and Tricks
 
-# Ender
+# Creality
+## Ender 3
+## Ender 5
