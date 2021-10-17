@@ -6,17 +6,19 @@
 
 ## Basic Printer Configuration
 
-Make sure the printer is properly setup to printing single color before trying to move to multi-color printing.  
+Make sure the printer is properly setup to printing single color before trying to move to multi-color printing. 
+ 
 
 - [ ] Set the Correct bed shape and size
 - [ ] Calibrate your extruder
 - [ ] Level bed and calibrate first layer
+- [ ] Before printing assign colors to the extruders 
 
 ## PALETTE Model specific configuration
 
 ```
 
-; No additional specification is needed for **PALETTE 2** or PALETTE 2 PRO
+; No additional specification is needed for PALETTE 2 or PALETTE 2 PRO
 
 ; Add this line if you have a PALETTE 3 PRO printer (8 color version)
 ;P2PP PALETTE3_PRO
@@ -34,9 +36,9 @@ For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts ge
 
 **Printer Profile. This will create a profile on your Palette for the your printer.**
 **Use the code format below**
+
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
-
 ```
 e.g.
 ```
@@ -154,6 +156,23 @@ C:\p2pp\p2pp.exe;
 ## MK3(S)
 
 ### Startup G-code (Prusa Slicer "Printer Settings" Tab, Custom G-code menu)
+
+
+```
+;P2PP PRINTERPROFILE=<enter your printerprofile id here>
+
+;P2PP MATERIAL_DEFAULT_0_0_0
+;P2PP MATERIAL_PVA_PVA_0_0_0
+;P2PP MATERIAL_PVA_PLA_0_0_0
+;P2PP MATERIAL_PLA_PLA_0_0_0
+;P2PP MATERIAL_PET_PET_0_0_0
+
+;P2PP CONSOLEWAIT
+
+```
+
+
+
 ### Tips and Tricks
 
 * Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
