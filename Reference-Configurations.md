@@ -189,14 +189,22 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 
 ### Tips and Tricks
 
-* Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
+* The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
 
 
 ## Mini(+) - bowden
+### Bed Size
 ### Startup G-code
+### Tips and Tricks
 
 This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
 
 # Creality
 ## Ender 3
+### Bed Size
+### Startup G-code
+### Tips and Tricks
 ## Ender 5
+### Bed Size
+### Startup G-code
+### Tips and Tricks
