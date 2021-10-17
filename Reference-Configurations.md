@@ -2,10 +2,7 @@
 **This page offers reference configurations for several printers as well as tips and tricks to make your installation as seamless as possible.  If you notice mistakes or have suggestions for additional information to be added onto this page feel free to post on the Facebook P2PP Community Help Page**
 ***
 
-# Prusa Research
 
-## MK3(S)
-### Startup G-code (Prusa Slicer "Printer Settings" Tab, Custom G-code menu)
 
 **PALETTE Model specific configuration:**
 
@@ -89,7 +86,7 @@ extraendfilament=length in mm.  The i.e is what i use for my prusa mk3
 
 i.e
 ```
-;P2PP EXTRAENDFILAMENT=100
+;P2PP EXTRAENDFILAMENT=120
 ```
 ##
 If you would like P2PP to connect to the internet and check for the newest version of P2PP each time it is ran add this code
@@ -117,15 +114,12 @@ G92 E0.0
 ```
 
 
-
 **Filament Settings** 
 Filament Tab on Prusa Slicer
 Custom G-code - Start G-code
 
 These codes need to go there
-
 ```
-;P2PP ENDPURGETOWER
 ;P2PP FN=[filament_preset]
 ;P2PP FT=[filament_type]
 ;P2PP FC=[extruder_colour]
@@ -144,23 +138,19 @@ C:\p2pp\p2pp.exe;
 
 
 
+# Prusa Research
 
+## MK3(S)
 
-
-
+### Startup G-code (Prusa Slicer "Printer Settings" Tab, Custom G-code menu)
 ### Tips and Tricks
 
 * Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
- 
+
 
 ## Mini
 ### Startup G-code
 
-`
-;P2PP PRINTERPROFILE=<enter your printerprofile id here>
-`
-
-### Tips and Tricks
 
 # Creality
 ## Ender 3
