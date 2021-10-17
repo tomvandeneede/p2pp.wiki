@@ -7,14 +7,17 @@
 ## PALETTE Model specific configuration
 
 ```
+
+; Add this line if you have a PALETTE 3 PRO printer (8 color version)
 ;P2PP PALETTE3_PRO
-```
+
 ; No additional specification is needed for PALETTE 2 or PALETTE 2 PRO
 
 ; Add this line if you have a PALETTE 3 printer (4 color version)
 ;P2PP PALETTE3
 
-; Add this line if you have a PALETTE 3 PRO printer (8 color version)
+
+```
 ##
 
 **Have the Palette 3 start the pre-heat procedure**
