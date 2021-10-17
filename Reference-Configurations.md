@@ -4,7 +4,7 @@
 
 # General information
 
-**PALETTE Model specific configuration:**
+## PALETTE Model specific configuration
 
 ```
 ;P2PP PALETTE3_PRO
