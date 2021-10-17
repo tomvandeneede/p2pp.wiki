@@ -157,7 +157,7 @@ C:\p2pp\p2pp.exe;
 
 ### Startup G-code 
 
-Ths code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
+This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
 
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
@@ -182,6 +182,7 @@ Ths code should be added at the end of the Prusa Slicer **Printer Settings** Tab
 ## Mini
 ### Startup G-code
 
+This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
 
 # Creality
 ## Ender 3
