@@ -212,7 +212,7 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 ### Tips and Tricks
 
 ## **CR-10S**
-### Mosaic Setup Video
+### Mosaic Setup Video for the Palette 2
 Watch the mosaic setup video for the CR-10S [here](https://www.youtube.com/watch?v=5DuGGmxKv94)
 
 ### Bed Size
