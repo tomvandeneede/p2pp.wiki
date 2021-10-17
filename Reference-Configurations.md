@@ -158,6 +158,8 @@ C:\p2pp\p2pp.exe;
 
 ## **MK3(S) - direct drive**
 
+Thanks to Marc Siegel for his input.
+
 
 ### Bed Size
 
