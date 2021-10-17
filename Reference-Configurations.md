@@ -158,6 +158,13 @@ C:\p2pp\p2pp.exe;
 
 ## MK3(S) - direct drive
 
+
+### Bed Size
+
+```
+Rectangular Origin-(0,0)  Size-(250,210)
+```
+
 ### Startup G-code 
 
 This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
