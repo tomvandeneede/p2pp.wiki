@@ -155,8 +155,9 @@ C:\p2pp\p2pp.exe;
 
 ## MK3(S)
 
-### Startup G-code (Prusa Slicer "Printer Settings" Tab, Custom G-code menu)
+### Startup G-code 
 
+Ths code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
 
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
