@@ -13,6 +13,7 @@ Make sure the printer is properly setup to printing single color before trying t
 - [ ] Calibrate your extruder
 - [ ] Level bed and calibrate first layer
 - [ ] Before printing assign colors to the extruders 
+- [ ] Don't forget to set the purge lengths - they are reset when you close the PrusaSlicer - this has nothing to do with P2PP. 
 
 ## PALETTE Model specific configuration
 
