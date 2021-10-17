@@ -16,8 +16,7 @@ Make sure the printer is properly setup to printing single color before trying t
 
 ```
 
-; No additional specification is needed for PALETTE 2 or PALETTE 2 PRO
-; in connected mode
+; No additional specification is needed for **PALETTE 2** or PALETTE 2 PRO
 
 ; Add this line if you have a PALETTE 3 PRO printer (8 color version)
 ;P2PP PALETTE3_PRO
