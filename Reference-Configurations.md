@@ -156,7 +156,7 @@ C:\p2pp\p2pp.exe;
 
 # Prusa Research
 
-## MK3(S) - direct drive
+## **MK3(S) - direct drive**
 
 
 ### Bed Size
@@ -192,7 +192,7 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 * The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
 
 
-## Mini(+) - bowden
+## **Mini(+) - bowden**
 ### Bed Size
 ### Startup G-code
 ### Tips and Tricks
@@ -200,11 +200,18 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
 
 # Creality
-## Ender 3
+
+## **Ender 3**
 ### Bed Size
 ### Startup G-code
 ### Tips and Tricks
-## Ender 5
+
+## **Ender 5**
+### Bed Size
+### Startup G-code
+### Tips and Tricks
+
+## **CR-10S**
 ### Bed Size
 ### Startup G-code
 ### Tips and Tricks
