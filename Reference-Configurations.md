@@ -189,6 +189,8 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 
 ### Tips and Tricks
 
+* Link to a [tubeholder](https://www.thingiverse.com/thing:4807526)
+
 * The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
 
 
