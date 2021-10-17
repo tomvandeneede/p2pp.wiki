@@ -153,7 +153,7 @@ C:\p2pp\p2pp.exe;
 
 # Prusa Research
 
-## MK3(S)
+## MK3(S) - direct drive
 
 ### Startup G-code 
 
@@ -179,7 +179,7 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 * Prusa MKS3 is the easiest printer to configure.  As this was the default printer when P2PP was released most of the default settings that come with P2PP are chosen for this very printer. 
 
 
-## Mini
+## Mini(+) - bowden
 ### Startup G-code
 
 This code should be added at the end of the Prusa Slicer **Printer Settings** Tab, under **Custom G-code** / **Startup G-Code**
