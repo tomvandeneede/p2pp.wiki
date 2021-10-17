@@ -18,13 +18,14 @@
 ;P2PP PALETTE3
 
 ```
-##
+
+For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts generating filament.  It is can be turned on as follows
 
 **Have the Palette 3 start the pre-heat procedure**
 ```
 ;P2PP P3_PROCESSPREHEAT
 ```
-##
+
 
 **Printer Profile. This will create a profile on your Palette for the your printer.**
 **Use the code format below**
