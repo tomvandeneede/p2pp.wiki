@@ -172,6 +172,9 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
 
+;P2PP EXTRAENDFILAMENT=120
+;P2PP LINEARPINGLENGTH=350
+
 ;P2PP MATERIAL_DEFAULT_0_0_0
 ;P2PP MATERIAL_PVA_PVA_0_0_0
 ;P2PP MATERIAL_PVA_PLA_0_0_0
