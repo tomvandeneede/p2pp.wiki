@@ -4,6 +4,14 @@
 
 # General information
 
+## Basic Printer Configuration
+
+Make sure the printer is properly setup to printing single color before trying to move to multi-color printing.  
+
+- [ ] Set the Correct bed shape and size
+- [ ] Calibrate your extruder
+- [ ] Level bed and calibrate first layer
+
 ## PALETTE Model specific configuration
 
 ```
@@ -49,9 +57,6 @@ The Palette 3 is 130mm for the first and 90mm for each consecutive splice.
 For Palette 2 these values are 100mm for the first splice and 80mm for any consecutive splice.
 
 i.e
-
-term
-: definition
 
 ```
 ;P2PP SPLICEOFFSET=30
