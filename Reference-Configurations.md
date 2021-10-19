@@ -222,3 +222,32 @@ Watch the mosaic setup video for the CR-10S [here](https://www.youtube.com/watch
 ### Bed Size
 ### Startup G-code
 ### Tips and Tricks
+
+# *Voxelab*
+## **Aquila (Ender E3V2 Clone)**
+Extruder: Bowden (490mm)
+
+### Bed Size
+Bed: 220x220
+
+### Startup G-code
+```
+; Remove the next 2 lines if you want have a PALETTE 2
+;P2PP PALETTE3_PRO
+;P2PP P3_PROCESSPREHEAT
+
+;P2PP PRINTERPROFILE=a93e302ee66e4120
+;P2PP SPLICEOFFSET=30
+;P2PP MINSTARTSPLICE=135
+;P2PP MINSPLICE=90
+;P2PP MATERIAL_DEFAULT_0_0_0
+;P2PP MATERIAL_PVA_PVA_0_0_0
+;P2PP MATERIAL_PVA_PLA_0_0_0
+;P2PP MATERIAL_PLA_PLA_2_0_2
+;P2PP MATERIAL_PET_PET_0_0_0
+;P2PP LINEARPINGLENGTH=350
+; Adapt the length for your own actual bowden tube length
+;P2PP EXTRAENDFILAMENT=500
+```
+
+### Tips and Tricks
