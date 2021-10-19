@@ -225,6 +225,8 @@ Watch the mosaic setup video for the CR-10S [here](https://www.youtube.com/watch
 
 # *Voxelab*
 ## **Aquila (Ender E3V2 Clone)**
+
+Config provided by **Casey Eberle**
 Extruder: Bowden (490mm)
 
 ### Bed Size
