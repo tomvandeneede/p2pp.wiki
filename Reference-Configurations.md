@@ -158,8 +158,7 @@ C:\p2pp\p2pp.exe;
 
 ## **MK3(S) - direct drive**
 
-Thanks to Marc Siegel for his input.
-
+Config provided by **Marc Siegel**
 
 ### Bed Size
 
@@ -238,7 +237,7 @@ Bed: 220x220
 ;P2PP PALETTE3_PRO
 ;P2PP P3_PROCESSPREHEAT
 
-;P2PP PRINTERPROFILE=a93e302ee66e4120
+;P2PP PRINTERPROFILE=<enter your printerprofile id here>
 ;P2PP SPLICEOFFSET=30
 ;P2PP MINSTARTSPLICE=135
 ;P2PP MINSPLICE=90
