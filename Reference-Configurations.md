@@ -229,7 +229,9 @@ Config provided by **Casey Eberle**
 Extruder: Bowden (490mm)
 
 ### Bed Size
-Bed: 220x220
+```
+Rectangular Origin-(0,0)  Size-(220,220)
+```
 
 ### Startup G-code
 ```
