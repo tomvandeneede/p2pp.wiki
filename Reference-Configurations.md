@@ -249,7 +249,7 @@ Rectangular Origin-(0,0)  Size-(220,220)
 ;P2PP MATERIAL_PLA_PLA_2_0_2
 ;P2PP MATERIAL_PET_PET_0_0_0
 ;P2PP LINEARPINGLENGTH=350
-; Adapt the length for your own actual bowden tube length
+; Adapt to the length of your bowden tube
 ;P2PP EXTRAENDFILAMENT=500
 ```
 
