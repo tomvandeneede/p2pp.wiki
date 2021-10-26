@@ -18,7 +18,8 @@ Make sure the printer is properly setup to printing single color before trying t
 - [ ] Don't forget to set the purge lengths - they are reset when you close the PrusaSlicer - this has nothing to do with P2PP. 
 
 ***
-These settings will be NEEDED for all printers. Below are the basic needed settings.
+**These settings will be NEEDED for all printers. Below are the basic needed settings.**
+
 
 Start by loading your printer default profile in Prusa Slicer. 
 
@@ -27,13 +28,16 @@ This will set Prusa Slicer to expert mode so some of the below settings can be e
 
 Start with the **Printer Settings Tab** in Prusa Slicer
 
-General > **Capabilites** > Extruders
-Change to 8 and check box for Single Extruder Multi Material
+**General** > **Capabilities** > **Extruders**
+Change to 8 and check box for **Single Extruder Multi Material**
 
 
-## PALETTE Model specific configuration
+
+## P2PP Configurations
+
 The following codes will go in Prusa Slicer **"Print Setting tab"** > **Custom G-code** > **Start G-code**
 
+**PALETTE Model specific configuration**
 ```
 
 ; No additional specification is needed for PALETTE 2 or PALETTE 2 PRO
@@ -52,7 +56,7 @@ For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts ge
 ;P2PP P3_PROCESSPREHEAT
 ```
 
-**Printer Profile. This will create a profile on your Palette for the your printer.**
+**Printer Profile**. This will create a profile on your Palette for the your printer.
 **Use the code format below**
 
 ```
@@ -169,23 +173,39 @@ P2 will use an extension of .mcf.gcode
 
 P3 will use extension of .mcfx
 
-i.e P2
+e.g P2
 ```
 {input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcf.gcode
 ```
-i.e P3
+e.g P3
 ```
 {input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcfx
 ``` 
 
 **Post-processing script **
-P2pp should be extracted to your C: drive to simplicity
+P2pp should be extracted to your C: drive for simplicity
 
 ```
 C:\p2pp\p2pp.exe;
 ```
+- [ ]  Be sure to Save all other your profile within Prusa Slicer. Best to name them Palette <Model type> <printer name>
+       This will keep everything organized.
+       e.g.
+```
+Palette Pro 3 MK3 Printer
+Palette Pro 3 MK3 PLA
+Palette Pro 3 MK3 Print setting
+```
+            
+### Tips and Tricks
 
+* Link to a [MK3 P2 tube holder ](https://www.thingiverse.com/thing:4807526)
+* Link to a [MK3 P3 tube holder](https://www.thingiverse.com/thing:4970083)
+* Link to a [8 Color quick print pie](https://www.thingiverse.com/thing:5014166)
 
+* The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
+
+### Sample Configuration from members 
 
 
 
@@ -220,16 +240,6 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 ;P2PP CONSOLEWAIT
 
 ```
-
-
-
-### Tips and Tricks
-
-* Link to a [MK3 P2 tube holder ](https://www.thingiverse.com/thing:4807526)
-* Link to a [MK3 P3 tube holder](https://www.thingiverse.com/thing:4970083)
-* Link to a [8 Color quick print pie](https://www.thingiverse.com/thing:5014166)
-
-* The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
 
 
 ## **Mini(+) - bowden**
