@@ -9,7 +9,7 @@
 ## Basic Printer Configuration
 
 Make sure the printer is properly setup to printing single color before trying to move to multi-color printing. 
-This settings will be NEEDED for all printers. 
+
 
 - [ ] Set the Correct bed shape and size
 - [ ] Calibrate your extruder
@@ -17,7 +17,22 @@ This settings will be NEEDED for all printers.
 - [ ] Before printing assign colors to the extruders 
 - [ ] Don't forget to set the purge lengths - they are reset when you close the PrusaSlicer - this has nothing to do with P2PP. 
 
+***
+These settings will be NEEDED for all printers. Below are the basic needed settings.
+
+Start by loading your printer default profile in Prusa Slicer. 
+
+Go to the Configuration Menu. Then MODE > and click EXPERT
+This will set Prusa Slicer to expert mode so some of the below settings can be enter.
+
+Start with the **Printer Settings Tab** in Prusa Slicer
+
+General > **Capabilites** > Extruders
+Change to 8 and check box for Single Extruder Multi Material
+
+
 ## PALETTE Model specific configuration
+The following codes will go in Prusa Slicer **"Print Setting tab"** > **Custom G-code** > **Start G-code**
 
 ```
 
@@ -63,7 +78,7 @@ splice and 80mm for consecutive splices.
 The Palette 3 is 130mm for the first and 90mm for each consecutive splice.
 For Palette 2 these values are 100mm for the first splice and 80mm for any consecutive splice.
 
-i.e
+e.g.
 
 ```
 ;P2PP SPLICEOFFSET=30
@@ -88,7 +103,7 @@ You can defined your FROM filament to your TO filament with the format below
 **;P2PP MATERIAL_Filament From_Filament to_Heat_Compression_Cooling**
 
 
-i.e
+e.g.
 ```
 ;P2PP MATERIAL_DEFAULT_0_0_0
 ;P2PP MATERIAL_PVA_PVA_0_0_0
@@ -103,7 +118,7 @@ This is to set how much extra filament to create at the end of the print.
 Normally a setting for bowden printers, but all can use it.
 extraendfilament=length in mm.  The i.e is what i use for my prusa mk3
 
-i.e
+e.g.
 ```
 ;P2PP EXTRAENDFILAMENT=120
 ```
@@ -113,7 +128,8 @@ If you would like P2PP to connect to the internet and check for the newest versi
 ;P2PP CHECKVERSION
 ```
 
-These settings go under the layer change window
+
+**These settings go under the layer change window**
 
 **Before Layer Change G-code**
 
@@ -133,6 +149,7 @@ G92 E0.0
 
 
 **Filament Settings** 
+Now move to the 
 Filament Tab on Prusa Slicer
 Custom G-code - Start G-code
 
