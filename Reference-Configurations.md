@@ -61,8 +61,9 @@ For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts ge
 
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
-
+```
 P2 is 16 character profile ID
+
 P3 is 32 character profile ID
 
 You can enter a random 16 or 32 character number. Or use the one below or generate one from the link below
