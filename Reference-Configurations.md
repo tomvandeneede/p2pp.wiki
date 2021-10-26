@@ -9,7 +9,7 @@
 ## Basic Printer Configuration
 
 Make sure the printer is properly setup to printing single color before trying to move to multi-color printing. 
- 
+This settings will be NEEDED for all printers. 
 
 - [ ] Set the Correct bed shape and size
 - [ ] Calibrate your extruder
@@ -113,7 +113,6 @@ If you would like P2PP to connect to the internet and check for the newest versi
 ;P2PP CHECKVERSION
 ```
 
-
 These settings go under the layer change window
 
 **Before Layer Change G-code**
@@ -147,7 +146,7 @@ These codes need to go there
 **Print Settings**
 Print Settings Tab - Output option
 
-Output filename format
+**Output filename format**
 
 P2 will use an extension of .mcf.gcode
 
@@ -162,7 +161,7 @@ i.e P3
 {input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcfx
 ``` 
 
-Post-processing script 
+**Post-processing script **
 P2pp should be extracted to your C: drive to simplicity
 
 ```
@@ -209,7 +208,9 @@ This code should be added at the end of the Prusa Slicer **Printer Settings** Ta
 
 ### Tips and Tricks
 
-* Link to a [tubeholder](https://www.thingiverse.com/thing:4807526)
+* Link to a [MK3 P2 tube holder ](https://www.thingiverse.com/thing:4807526)
+* Link to a [MK3 P3 tube holder](https://www.thingiverse.com/thing:4970083)
+* Link to a [8 Color quick print pie](https://www.thingiverse.com/thing:5014166)
 
 * The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
 
