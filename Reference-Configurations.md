@@ -188,6 +188,7 @@ P2pp should be extracted to your C: drive for simplicity
 ```
 C:\p2pp\p2pp.exe;
 ```
+***
 - [ ]  Be sure to Save all other your profile within Prusa Slicer. Best to name them Palette <Model type> <printer name>
        This will keep everything organized.
        e.g.
@@ -196,7 +197,8 @@ Palette Pro 3 MK3 Printer
 Palette Pro 3 MK3 PLA
 Palette Pro 3 MK3 Print setting
 ```
-            
+
+***           
 ### Tips and Tricks
 
 * Link to a [MK3 P2 tube holder ](https://www.thingiverse.com/thing:4807526)
@@ -204,6 +206,8 @@ Palette Pro 3 MK3 Print setting
 * Link to a [8 Color quick print pie](https://www.thingiverse.com/thing:5014166)
 
 * The Prusa MKS3 is the easiest printer to configure as this was the default printer for P2PP was designed. A such, most of the default settings that come with P2PP are set for this very printer. 
+
+***
 
 ### Sample Configuration from members 
 
