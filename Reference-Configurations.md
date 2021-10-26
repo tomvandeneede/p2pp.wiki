@@ -42,6 +42,9 @@ For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts ge
 
 ```
 ;P2PP PRINTERPROFILE=<enter your printerprofile id here>
+
+P2 is 16 character profile ID
+P3 is 32 character profile ID
 ```
 e.g.
 ```
@@ -144,7 +147,23 @@ These codes need to go there
 **Print Settings**
 Print Settings Tab - Output option
 
+Output filename format
+
+P2 will use an extension of .mcf.gcode
+
+P3 will use extension of .mcfx
+
+i.e P2
+```
+{input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcf.gcode
+```
+i.e P3
+```
+{input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcfx
+``` 
+
 Post-processing script 
+P2pp should be extracted to your C: drive to simplicity
 
 ```
 C:\p2pp\p2pp.exe;
