@@ -1,7 +1,7 @@
 ***
 **This page offers reference configurations for several printers as well as tips and tricks to make your installation as seamless as possible.  If you notice mistakes or have suggestions for additional information to be added onto this page feel free to post on the Facebook P2PP Community Help Page**
 ***
-**Make sure to carefully review the configurations before applying them to your setup.   Some settings on one printer may not have the same result on your printer. All material on this page is provided as is with no warranty nor responsibility from out side.  **  
+Make sure to carefully review the configurations before applying them to your setup.   Some settings on one printer may not have the same result on your printer. All material on this page is provided as is with no warranty nor responsibility from out side.   
 ***
 
 # General information
@@ -73,7 +73,7 @@ If you have multiply printers that you will be used with a single Palette.
 
 Each printer setup will need its own ID.
 
-```
+
 e.g.
 ```
 ;P2PP PRINTERPROFILE=b166923b074bce66
@@ -162,6 +162,7 @@ G92 E0.0
 
 
 **Filament Settings** 
+
 Now move to the 
 Filament Tab on Prusa Slicer
 Custom G-code - Start G-code
@@ -191,7 +192,8 @@ e.g P3
 {input_filename_base}_{layer_height}mm_{filament_type[0]}_{printer_model}_{print_time}.mcfx
 ``` 
 
-**Post-processing script **
+**Post-processing script**
+
 P2pp should be extracted to your C: drive for simplicity
 
 ```
