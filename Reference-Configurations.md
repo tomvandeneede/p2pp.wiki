@@ -21,9 +21,9 @@ Make sure the printer is properly setup to printing single color before trying t
 **These settings will be NEEDED for all printers. Below are the basic needed settings.**
 
 
-Start by loading your printer default profile in Prusa Slicer. 
+Start by loading your printer default profile in **Prusa Slicer**. 
 
-Go to the Configuration Menu. Then MODE > and click EXPERT
+Go to the **Configuration Menu**. Then **MODE** > and click **EXPERT**
 This will set Prusa Slicer to expert mode so some of the below settings can be enter.
 
 Start with the **Printer Settings Tab** in Prusa Slicer
@@ -38,19 +38,21 @@ Change to 8 and check box for **Single Extruder Multi Material**
 The following codes will go in Prusa Slicer **"Print Setting tab"** > **Custom G-code** > **Start G-code**
 
 **PALETTE Model specific configuration**
-```
+
 
 ; No additional specification is needed for PALETTE 2 or PALETTE 2 PRO
 
-; Add this line if you have a PALETTE 3 PRO printer (8 color version)
+Add this line if you have a PALETTE 3 PRO printer (8 color version)
+```
 ;P2PP PALETTE3_PRO
-
-; Add this line if you have a PALETTE 3 printer (4 color version)
+```
+Add this line if you have a PALETTE 3 printer (4 color version)
+```
 ;P2PP PALETTE3
-
 ```
 
-For PALETTE 3 there is an option to pre-heat the extruder when PALETTE starts generating filament.  It is can be turned on as follows
+
+**For PALETTE 3** there is an option to **pre-heat the extruder** when PALETTE starts generating filament.  It is can be turned on as follows
 
 ```
 ;P2PP P3_PROCESSPREHEAT
@@ -74,9 +76,14 @@ If you have multiply printers that you will be used with a single Palette.
 Each printer setup will need its own ID.
 
 
-e.g.
+e.g. P2 ID
 ```
 ;P2PP PRINTERPROFILE=b166923b074bce66
+```
+
+e.g P3
+```
+;P2PP PRINTERPROFILE=56a564b6077fa7bb84ea1c9097193a28
 ```
 
 ##
