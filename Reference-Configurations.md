@@ -86,6 +86,18 @@ e.g P3
 ;P2PP PRINTERPROFILE=56a564b6077fa7bb84ea1c9097193a28
 ```
 
+
+##
+**Preview Image (P3)**
+
+Under **Printer Settings** / **General** / **Firmware** you will find a setting _G-Code thumbnails_
+Enter a value 
+```
+640x480 
+```
+here to include a 640x480 pixel preview image to the generated MCFX file.
+
+
 ##
 **Splice settings**
 
