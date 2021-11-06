@@ -87,16 +87,6 @@ e.g P3
 ```
 
 
-##
-**Preview Image (P3)**
-
-Under **Printer Settings** / **General** / **Firmware** you will find a setting _G-Code thumbnails_
-Enter a value 
-```
-640x480 
-```
-here to include a 640x480 pixel preview image to the generated MCFX file.
-
 
 ##
 **Splice settings**
@@ -178,20 +168,17 @@ G92 E0.0
 ;LAYER [layer_num]
 ;LAYERHEIGHT [layer_z]
 ```
+##
+**Preview Image (P3)**
 
-
-**Filament Settings** 
-
-Now move to the 
-Filament Tab on Prusa Slicer
-Custom G-code - Start G-code
-
-These codes need to go there
+Under **Printer Settings** / **General** / **Firmware** you will find a setting _G-Code thumbnails_
+Enter a value 
 ```
-;P2PP FN=[filament_preset]
-;P2PP FT=[filament_type]
-;P2PP FC=[extruder_colour]
+640x480 
 ```
+here to include a 640x480 pixel preview image to the generated MCFX file.
+
+
 ##
 **Print Settings**
 Print Settings Tab - Output option
