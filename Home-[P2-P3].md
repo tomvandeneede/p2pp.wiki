@@ -5,7 +5,7 @@ P2PP is a Prusa Slicer Post processing script that has been originally developed
 
 **BEFORE YOU START:**
 
-p2pp is an independently developed post processing script designed to allow Palette+/2/pro/s users the ability to use Prusaslicer's advanced features natively directly from Prusaslicer. We test features before releasing but please understand you use this script at your own risk. We are not responsible for any damage caused.
+p2pp is an independently developed post processing script designed to allow Palette+/2(S)(Pro)/P3(pro) users the ability to use Prusaslicer's advanced features natively directly from Prusaslicer. We test features before releasing but please understand you use this script at your own risk. We are not responsible for any damage caused.
 
 
 #How to get started
