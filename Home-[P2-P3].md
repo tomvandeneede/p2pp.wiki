@@ -44,7 +44,7 @@ Downside is that the new files have grown quite a bit bigger...
 
 * [ P2PP Community help ](https://www.facebook.com/groups/591271211347189/) on facebook for P2PP related issues
 * [ Mosaic Palette Users ](https://www.facebook.com/groups/mosaic.users) on facebook Hardware related issues
-* [ P2PP Github Discussion Forum] (https://github.com/tomvandeneede/p2pp/discussions/117)
+* [ P2PP Github Discussion Forum](https://github.com/tomvandeneede/p2pp/discussions/117)
 
 # Acknowledgements
 
