@@ -20,6 +20,9 @@ As we speak, P2PP has been tested with PS2.3.   P2PP has been adapted to work wi
 
 ##*** P2PP installations should now be downloaded from following locations ***
 
+It is advised to go with the latest development version to reduce the risk of issues/incompatibilities.   
+Versions as of 8.0.0 support PS2.4
+
 
 Type | MacOS | Windows
 ----|---|---
