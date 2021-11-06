@@ -26,8 +26,7 @@ Versions as of 8.0.0 support PS2.4
 
 Type | MacOS | Windows
 ----|---|---
-DEVELOPMENT RELEASES |[DropBox Share ](https://www.dropbox.com/sh/81pvsrvrq6tvdkn/AAB1S9UDWx9yjB4C__nU-3Xca?dl=0) | [DropBox Share ](https://www.dropbox.com/sh/sb9tj3ct53vtrxm/AACRoFVT9nxTa--8SWFYFkWpa?dl=0)
-STABLE RELEASE | [DropBox Share ](https://www.dropbox.com/sh/trbf4q6dwsvtvuf/AAAqxh2q3dwH6rXGAalKurrsa?dl=00) | [DropBox Share ](https://www.dropbox.com/sh/uld6w78njjdq9sg/AADPZy4kwi4NztooUYqh8zFoa?dl=0)
+CURRENT RELEASE |[DropBox Share ](https://www.dropbox.com/sh/81pvsrvrq6tvdkn/AAB1S9UDWx9yjB4C__nU-3Xca?dl=0) | [DropBox Share ](https://www.dropbox.com/sh/sb9tj3ct53vtrxm/AACRoFVT9nxTa--8SWFYFkWpa?dl=0)
 OLDER RELEASES  | [DropBox Share ](https://www.dropbox.com/sh/prmlxam3hleyqny/AAC7gcW9MF7AbeWTEkJgXu-ma?dl=0)| [DropBox Share ](https://www.dropbox.com/sh/eqr3aw20ucm4c85/AADe2k8ngeoRNlJQOAYUB3Ofa?dl=0)
 
 The new file comes with a python version, including all required libraries in a single distribution.   This should make P2PP immune for changes to the Python environment on your computer or installation of other versions of the needed libraries
