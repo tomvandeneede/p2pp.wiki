@@ -27,10 +27,21 @@ DEVELOPMENT RELEASES |[DropBox Share ](https://www.dropbox.com/sh/81pvsrvrq6tvdk
 STABLE RELEASE | [DropBox Share ](https://www.dropbox.com/sh/trbf4q6dwsvtvuf/AAAqxh2q3dwH6rXGAalKurrsa?dl=00) | [DropBox Share ](https://www.dropbox.com/sh/uld6w78njjdq9sg/AADPZy4kwi4NztooUYqh8zFoa?dl=0)
 OLDER RELEASES  | [DropBox Share ](https://www.dropbox.com/sh/prmlxam3hleyqny/AAC7gcW9MF7AbeWTEkJgXu-ma?dl=0)| [DropBox Share ](https://www.dropbox.com/sh/eqr3aw20ucm4c85/AADe2k8ngeoRNlJQOAYUB3Ofa?dl=0)
 
-The new file comes with a python version, including all required libraries in a single distribution.   This should make P2PP imune for changes to the Python enviromnment on your computer or installation of other versions of the needed libraries
+The new file comes with a python version, including all required libraries in a single distribution.   This should make P2PP immune for changes to the Python environment on your computer or installation of other versions of the needed libraries
 
 Downside is that the new files have grown quite a bit bigger...
 
+
+#Basic Installation instructions:
+
+* [ P3 Reference Installation ](https://github.com/tomvandeneede/p2pp/wiki/Reference-Configurations)
+* [ P3 Setup Manual ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20P3%20Setup.pdf) [software install / config]
+* [ P2 Setup Information ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP.user.manual.pdf) [configuration only / install see P3 docs]
+
+#If you need assistance
+
+* [ P2PP Community help ](https://www.facebook.com/groups/591271211347189/) on facebook for P2PP related issues
+* [ Mosaic Palette Users ](https://www.facebook.com/groups/mosaic.users) on facebook Hardware related issues
 
 # Acknowledgements
 
