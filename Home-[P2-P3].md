@@ -1,6 +1,6 @@
 # P2PP Wiki
 
-# P2PP Purpose
+## P2PP Purpose
 P2PP is a Prusa Slicer Post processing script that has been originally developed for the Palette 2 to offer seamless integration into the Prusa Slicer Gcode generation workflow, hens the maybe somewhat weid name P2PP - P(alette)2 P(ost)P(rocessor).   P2PP is installed on the same PC where PS is running as a separate program that Prusa Slicer will all at the very end of its processing cycle during the gcode export.
 
 **BEFORE YOU START:**
@@ -8,10 +8,10 @@ P2PP is a Prusa Slicer Post processing script that has been originally developed
 p2pp is an independently developed post processing script designed to allow Palette+/2(S)(Pro)/P3(pro) users the ability to use Prusaslicer's advanced features natively directly from Prusaslicer. We test features before releasing but please understand you use this script at your own risk. We are not responsible for any damage caused.
 
 
-#How to get started
+## How to get started
 Thought the idea is to create a seamless experience the installation requires a fair bit of attention.   These pages are here to help you move towards a successful installation.    Remember that P2PP is community effort.   Keep that in mind when reaching out for help and in turn, when you feel you can contribute to solving other people's problems, please don't hesitate.
 
-#Downloading P2PP
+## Downloading P2PP
 
 Starting with version 6.0.0 P2PP has undergone significant changes.  The tool is now available as a windows' application ZIP file or, a macOS' DMG file. from the [following location](https://www.dropbox.com/sh/q0vhg6u90a8wbox/AAB2jEGWGZBYlqXnTCLkojCla?dl=0) (under development/macOS of development/Windows folder)
 You have to download the file with the latest version onto your computer and either unzip it to the location of your choice on a Windows machine or open the DMG and move the application over to the Applications folder on macOS.
@@ -36,26 +36,26 @@ The new file comes with a python version, including all required libraries in a 
 Downside is that the new files have grown quite a bit bigger...
 
 
-#Basic Installation instructions:
+## Basic Installation instructions:
 
 * [ P3 Reference Installation ](https://github.com/tomvandeneede/p2pp/wiki/Reference-Configurations) (Quick Start)
 * [ P3 Setup Manual ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20P3%20Setup.pdf) [software install / config]
 * [ P2 Setup Information ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP.user.manual.pdf) [configuration only / install see P3 docs]
 
-#If you need assistance
+## If you need assistance
 
 * [ P2PP Community help ](https://www.facebook.com/groups/591271211347189/) on facebook for P2PP related issues
 * [ Mosaic Palette Users ](https://www.facebook.com/groups/mosaic.users) on facebook Hardware related issues
 * [ P2PP Github Discussion Forum](https://github.com/tomvandeneede/p2pp/discussions/117)
 
-# Acknowledgements
+## Acknowledgements
 
 Thanks to.....
-Tim Brookman for the co-development of this plugin.
+Tim Brookman for the co-development of this post processing script.
 Klaus, Khalil ,Casey, Jermaul, Paul, Gideon,   (and all others) for the endless testing and valuable feedback and the ongoing P2PP support to the community...it's them driving the improvements...
-Kurt for making the instructional video n setting up and using p2pp.
 
-# Make a donation...
+
+## Make a donation...
 
 If you like this software and want to support its development you can make a small donation to support further development of P2PP.
 
@@ -63,7 +63,7 @@ If you like this software and want to support its development you can make a sma
 
 
 
-# **Good luck & happy printing !!!**
+## **Good luck & happy printing !!!**
 
 
 
