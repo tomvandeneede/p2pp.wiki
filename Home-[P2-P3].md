@@ -17,7 +17,7 @@ Just download the new version and unzip it over the version you want to upgrade.
 
 You will have to perform a download and installation as per new installation instructions.  There is no need to go through the full configuration again, you sill only need perform the steps in the chapter on "script configuration in PrusaSlicer"
 
-## How to get started
+## New installation...getting startd
 Thought the idea is to create a seamless experience the installation requires a fair bit of attention.   These pages are here to help you move towards a successful installation.    Remember that P2PP is community effort.   Keep that in mind when reaching out for help and in turn, when you feel you can contribute to solving other people's problems, please don't hesitate.
 
 ## Downloading P2PP
