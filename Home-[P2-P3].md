@@ -7,6 +7,15 @@ P2PP is a Prusa Slicer Post processing script that has been originally developed
 
 p2pp is an independently developed post processing script designed to allow Palette+/2(S)(Pro)/P3(pro) users the ability to use Prusaslicer's advanced features natively directly from Prusaslicer. We test features before releasing but please understand you use this script at your own risk. We are not responsible for any damage caused.
 
+## Upgrading P2PP
+
+### From the current distribution way (dmg and zip files)
+
+Just download the new version and unzip it over the version you want to upgrade.   No further action is needed.
+
+### From an old installation method (using the Github master/dev code zips)
+
+You will have to perform a download and installation as per new installation instructions.  There is no need to go through the full configuration again, you sill only need perform the steps in the chapter on "script configuration in PrusaSlicer"
 
 ## How to get started
 Thought the idea is to create a seamless experience the installation requires a fair bit of attention.   These pages are here to help you move towards a successful installation.    Remember that P2PP is community effort.   Keep that in mind when reaching out for help and in turn, when you feel you can contribute to solving other people's problems, please don't hesitate.
