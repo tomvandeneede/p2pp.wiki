@@ -86,7 +86,14 @@ e.g P3
 ;P2PP PRINTERPROFILE=56a564b6077fa7bb84ea1c9097193a28
 ```
 
+##
+**Linear Ping**
 
+By default pings are generated at increasing intervals in the print.  The first ping is around 350mm into the print, next one will be 3% longer and so on.   Linear ping disable this increase so all pings will happen at a fixed distance from the previous.   The advantage is that the Palette hardware is more frequently provided with correction data.  The minimal value for the Linear Ping = 300mm
+
+```
+;P2PP LINEARPINGLENGTH=350
+```
 
 ##
 **Splice settings**
