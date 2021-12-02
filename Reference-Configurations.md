@@ -117,7 +117,7 @@ e.g.
 ##
 This setting puts the printer in absolute extrusion mode. This is need to calculate the correct amount for filament to correctly add in the splices
 ```
-;P2PP ABSOLTEEXTRUDER
+;P2PP ABSOLUTEEXTRUDER
 ```
 ##
 **Splice Tuning information input**
