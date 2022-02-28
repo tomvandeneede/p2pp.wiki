@@ -52,22 +52,22 @@ This ocmmand instructs P2PP to generate code for usage with the BLOBSTER hardwar
 
 
 
-#### BLOBSTER_ADVANCED
+#### BLOBSTER_ADVANCED (Advanced mode only)
 
 Triggers the use of the ADVANCED features of BLOBSTER config in P2PP.   Note that you will have to supply the ADVANCED_LENGTH, ADVANCED_FAN and ADVANCED_SPEED parameters in order to use this feature
 
 
-#### BLOBSTER_ADVANCED_LENGTH
+#### BLOBSTER_ADVANCED_LENGTH (Advanced mode only)
 
 BLOBSTER_ADVANCED_LENGTH is a list of **lengths in mm**.  The sum of all these values defines the size of ONE blob.  For each element in the list, there needs to be a corresponding element in the BLOBSTER_ADVANCED_SPEED and BLOBSTER_ADVANCED_FAN list that defines the fan speed and purge speed of that section.   Purpose of these settings is to get better control over the BLOB formation, specially with larger blobs
 **All values must be WHOLE numbers separated by a comma**
 
-#### BLOBSTER_ADVANCED_SPEED
+#### BLOBSTER_ADVANCED_SPEED (Advanced mode only)
 
 BLOBSTER_ADVANCED_SPEED defines the **speed in mm/min** at which the specific segment of the blob will be printed.  The number of elements in this list needs to match the number of elements in the BLOBSTER_ADVANCED_LENGTH list.  
 **All values must WHOLE numbers separated by a comma**
 
-#### BLOBSTER_ADVANCED_FAN
+#### BLOBSTER_ADVANCED_FAN (Advanced mode only)
 
 BLOBSTER_ADVANCED_FAN defines the fan speed in % for a specific section of the blob.  It allows for tweaking the cooling applied already during the generation of the blob.  The number of elements in this list needs to match the number of elements in the BLOBSTER_ADVANCED_LENGTH list.  
 **All values must WHOLE numbers in range of [0-100] separated by a comma**
