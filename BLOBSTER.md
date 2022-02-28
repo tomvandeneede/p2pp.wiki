@@ -15,6 +15,7 @@ In standard mode BLOBSTER will take the following configuration parameters (valu
 
 ```
 ;P2PP BLOBSTER_ENABLE
+;P2PP BLOBSTER_PURGEPOSITION=254
 ;P2PP BLOBSTER_BLOBSIZE=180
 ;P2PP BLOBSTER_ENGAGETIME=1000
 ;P2PP BLOBSTER_BLOBSPEED=200
@@ -31,6 +32,7 @@ In standard mode BLOBSTER will take the following configuration parameters (valu
 ```
 ;P2PP BLOBSTER_ENABLE
 ;P2PP BLOBSTER_ADVANCED
+;P2PP BLOBSTER_PURGEPOSITION=254
 ;P2PP BLOBSTER_COOLINGTIME=60
 ;P2PP BLOBSTER_PRIME_BLOBS=0
 ;P2PP BLOBSTER_CLEARANCE_MM=30
@@ -46,6 +48,8 @@ In standard mode BLOBSTER will take the following configuration parameters (valu
 #### BLOBSTER_ENABLE
 
 This ocmmand instructs P2PP to generate code for usage with the BLOBSTER hardware.  Please note that for P2PP  BLOBSTER is considered a side-purge mechanism **so you will have to move the tower off the bed as a secondary trigger to use BLOBSTER**.
+
+
 
 
 #### BLOBSTER_ADVANCED
@@ -68,6 +72,11 @@ BLOBSTER_ADVANCED_SPEED defines the **speed in mm/min** at which the specific se
 BLOBSTER_ADVANCED_FAN defines the fan speed in % for a specific section of the blob.  It allows for tweaking the cooling applied already during the generation of the blob.  The number of elements in this list needs to match the number of elements in the BLOBSTER_ADVANCED_LENGTH list.  
 **All values must WHOLE numbers in range of [0-100] separated by a comma**
 
+
+#### BLOBSTER_PURGEPOSITION
+
+Sets the X-coordinate of the purge position.   Before producing a blob, the printer will move the head into that position before starting to purge
+
 #### BLOBSTER_COOLINGTIME
 
 Defines the cooling time after the blob is generated with the fan blowing at full speed of ver blob.   This will allow the blob to solidify and be pushed off afterwards.
@@ -89,10 +98,14 @@ Defines the amount of retract implemented during the moved between the purging p
 
 Defines the amount of filament deposited in one BLOB.   The amount is specified in mm
 
+#### BLOBSTER_BLOBSPEED (Standard mode only)
+
+Defines the **speed in mm/min** at which the blob will be printed.  The amount is specified in mm/min
 
 #### BLOBSTER_PRIME_BLOBS
 
 Since the rower needs to be put besides the print bed in BLOBSTER mode, there is no option to use a skirt because that would partially print off the bed.    When getting a short splice warning, you can then add one or more PRIME_BLOBS.   These are blobs generated right before the actual print starts so the first splice will become longer.
+
 
 
 
