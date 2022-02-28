@@ -13,6 +13,7 @@ BLOBSTER has 2 modes that can be used under P2PP - Standard mode and Advanved mo
 In standard mode BLOBSTER will take the following configuration parameters (values indicated are the default values pre-programmed in P2PP):
 
 
+```
 ;P2PP BLOBSTER_ENABLE
 ;P2PP BLOBSTER_BLOBSIZE=180
 ;P2PP BLOBSTER_ENGAGETIME=1000
@@ -21,11 +22,13 @@ In standard mode BLOBSTER will take the following configuration parameters (valu
 ;P2PP BLOBSTER_PRIME_BLOBS=0
 ;P2PP BLOBSTER_CLEARANCE_MM=30
 ;P2PP BLOBSTER_RETRACT=3
+```
 
 ### Advanced Mode
 
 In standard mode BLOBSTER will take the following configuration parameters (values indicated are the default values pre-programmed in P2PP).  **There are NO default values for the ADVANCED_LENGTH, ADVANCED_FAN and ADVANCED_SPEED parameters.**
 
+```
 ;P2PP BLOBSTER_ENABLE
 ;P2PP BLOBSTER_ADVANCED
 ;P2PP BLOBSTER_COOLINGTIME=60
@@ -36,7 +39,7 @@ In standard mode BLOBSTER will take the following configuration parameters (valu
 ;P2PP BLOBSTER_ADVANCED_LENGTH=100,100,8
 ;P2PP BLOBSTER_ADVANCED_SPEED=300,200,100
 ;P2PP BLOBSTER_ADVANCED_FAN=0,20,80
-
+```
 
 ### Command explaination
 
