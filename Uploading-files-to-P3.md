@@ -4,10 +4,9 @@
 
 * Uploading files to P3 / P3Pro is available as of version **8.0.28** of P2PP.
 * files **cannot exceed 1GB** in size
-* enable the file uploading and online interface in the P3 setup menu (please not that unlike in this image, both the **Local Web Client** and the **Local File Transfer** MIUST be turned **on** !!!
+* enable the file uploading and online interface in the P3 setup menu 
 
-![image](https://user-images.githubusercontent.com/45884325/156881264-a3d82805-8176-4420-bfb8-3295306535ff.png)
-
+![image](https://user-images.githubusercontent.com/45884325/156899752-09948bc3-f36f-4be6-83cd-13173eda4193.png)
 
 ## Configuration
 
