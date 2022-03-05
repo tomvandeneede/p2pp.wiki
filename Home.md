@@ -50,6 +50,12 @@ Downside is that the new files have grown quite a bit bigger...
 * [ Reference Configurations ](https://github.com/tomvandeneede/p2pp/wiki/Reference-Configurations) (Quick Start)
 * [ P3 Setup Manual ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20P3%20Setup.pdf) [software install / config]
 * [ P2 Setup Information ](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP.user.manual.pdf) [configuration only / install see P3 docs]
+* [ FIrst Print Calibration for P2](https://github.com/tomvandeneede/p2pp/wiki/First-Print-Calibration-%5BP2%5D)
+* [ Uploading files to P3](https://github.com/tomvandeneede/p2pp/wiki/Uploading-files-to-P3)
+* [ Purge Length Calculation ](https://github.com/tomvandeneede/p2pp/wiki/Purge-length-calculation)
+* [ Generating GCODE for the BLOBSTER attachment](https://github.com/tomvandeneede/p2pp/wiki/BLOBSTER)
+
+
 
 ## If you need assistance
 
