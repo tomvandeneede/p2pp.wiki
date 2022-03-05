@@ -29,7 +29,7 @@ As we speak, P2PP has been tested with PS2.3.   P2PP has been adapted to work wi
 
 Support is only offered on the latest version.   If you encounter software incompatibilities, try to update to the latest version to see if your problem has been fixed in later release
 
-## *** P2PP installations should now be downloaded from following locations ***
+## P2PP installations should now be downloaded from following locations 
 
    
 Versions as of 8.0.0 support PS2.4
