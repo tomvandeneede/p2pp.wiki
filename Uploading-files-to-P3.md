@@ -17,10 +17,15 @@ Add the following configuration items to your specifying the address where to se
 ;P2PP P3_UPLOADFILE
 ```
 
+
+
 Optionally you can also add the following line
 ```
 ;P2PP P3_SHOWPRINTERPAGE
+;P2PP P3_ROTATEINTERFACE
 ```
+
+The P3_ROTATEINTERFACE parameter only applies if you are operating the P3 in a rotated screen configuration (upside down)
 
 This command will open a browser to the printer after successfully uploading the file so you can start the print if you like from your computer.
 
