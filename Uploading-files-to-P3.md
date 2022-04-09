@@ -21,6 +21,14 @@ Don't put the brackets around the hostname of the IP address.  Also no need to i
 
 <img width="484" alt="image" src="https://user-images.githubusercontent.com/45884325/162558638-c38c99ef-7fb4-4a68-8f7e-ce98bf537282.png">
 
+So in my case the config looks like:
+```
+;P2PP P3_HOSTNAME=0PLM-P3P.local
+;P2PP P3_UPLOADFILE
+```
+
+
+## Additional settings
 
 Optionally you can also add the following line
 ```
