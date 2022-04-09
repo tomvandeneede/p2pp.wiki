@@ -23,6 +23,7 @@ Don't put the brackets around the hostname of the IP address.  Also no need to i
 
 So in my case the config looks like:
 ```
+;Example config! DO NOT COPY... 
 ;P2PP P3_HOSTNAME=0PLM-P3P.local
 ;P2PP P3_UPLOADFILE
 ```
