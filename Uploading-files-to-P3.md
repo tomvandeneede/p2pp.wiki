@@ -10,13 +10,16 @@
 
 ## Configuration
 
-Add the following configuration items to your specifying the address where to send the file to.   The P3_UPLOADFILE command is the trigger for sending the file to the printer.
+Add the following configuration items to your specifying the address where to send the file.   The **P3_UPLOADFIL**E command is the trigger for sending the file to the printer.
 
 ```
 ;P2PP P3_HOSTNAME=[hostname or IP address of P3]
 ;P2PP P3_UPLOADFILE
 ```
 
+Don't put the brackets around the hostname of the IP address.  Also no need to include the port number.   The hostname of your device should be the serial number of your Palette 3 that can be found in the menu under _Settings_ - _About_.  On my system I need to add _.local_ to the serial number to actually find the device.
+
+<img width="484" alt="image" src="https://user-images.githubusercontent.com/45884325/162558638-c38c99ef-7fb4-4a68-8f7e-ce98bf537282.png">
 
 
 Optionally you can also add the following line
@@ -25,7 +28,7 @@ Optionally you can also add the following line
 ;P2PP P3_ROTATEINTERFACE
 ```
 
-The P3_ROTATEINTERFACE parameter only applies if you are operating the P3 in a rotated screen configuration (upside down)
+The **P3_ROTATEINTERFACE** parameter only applies if you are operating the P3 in a rotated screen configuration (upside down)
 
 This command will open a browser to the printer after successfully uploading the file so you can start the print if you like from your computer.
 
