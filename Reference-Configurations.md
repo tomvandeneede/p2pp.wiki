@@ -74,7 +74,7 @@ To activate P3 upload in prusaslicer enter the following
 
 e.g.   P3_HOSTNAME=127.0.0.1   or   P3_HOSTNAME=0PLM-P3P.local
 #
-**Additional settings**
+**Additional upload settings**
 
 Optionally you can also add the following line
 ```
