@@ -57,7 +57,38 @@ Add this line if you have a PALETTE 3 printer (4 color version)
 ```
 ;P2PP P3_PROCESSPREHEAT
 ```
+#
 
+**For Palette 3 Uploading from prusaslicer to P3 local memory**
+
+* Uploading files to P3 / P3Pro is available for version 8.0.28 of P2PP and above.
+* Files cannot exceed 1GB in size
+* Enable the file uploading and online interface in the P3 setup menu
+
+To activate P3 upload in prusaslicer enter the following
+
+```
+;P2PP P3_UPLOADFILE
+;P2PP P3_HOSTNAME=[hostname or IP address of P3]
+```
+
+e.g.   P3_HOSTNAME=127.0.0.1   or   P3_HOSTNAME=0PLM-P3P.local
+#
+**Additional settings**
+
+Optionally you can also add the following line
+```
+;P2PP P3_SHOWPRINTERPAGE
+;P2PP P3_ROTATEINTERFACE
+```
+
+P3_ShowPrinterPage parameter will add a pop up window after the file has been successfully uploaded to your palette 3. This window will display the P3 local print menu. You will be able to start your print from here.
+
+The P3_ROTATEINTERFACE parameter only applies if you are operating the P3 in a rotated screen configuration (upside down)
+
+
+
+#
 **Printer Profile**. This will create a profile on your Palette for the your printer.
 **Use the code format below**
 
