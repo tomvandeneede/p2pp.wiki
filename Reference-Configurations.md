@@ -35,7 +35,7 @@ Change to 8 and check box for **Single Extruder Multi Material**
 
 ## P2PP Configurations
 
-The following codes will go in Prusa Slicer **"Print Setting tab"** > **Custom G-code** > **Start G-code**
+The following codes will go in Prusa Slicer **"Printer Setting tab" (the far right tab)** > **Custom G-code** > **Start G-code**
 
 **PALETTE Model specific configuration**
 
@@ -166,9 +166,10 @@ You can defined your FROM filament to your TO filament with the format below
 e.g.
 ```
 ;P2PP MATERIAL_DEFAULT_0_0_0
-;P2PP MATERIAL_PVA_PVA_0_0_0
-;P2PP MATERIAL_PVA_PLA_0_0_0
 ;P2PP MATERIAL_PLA_PLA_0_0_0
+;P2PP MATERIAL_ABS_ABS_0_0_0
+;P2PP MATERIAL_PLA1_PLA2_0_0_0
+;P2PP MATERIAL_PLA2_PLA1_0_0_0
 ;P2PP MATERIAL_PET_PET_0_0_0
 ```
 ##
@@ -210,11 +211,11 @@ G92 E0.0
 **Preview Image (P3)**
 
 Under **Printer Settings** / **General** / **Firmware** you will find a setting _G-Code thumbnails_
-Enter a value 
+Enter the value 
 ```
 640x480 
 ```
-here to include a 640x480 pixel preview image to the generated MCFX file.
+This will include a preview image for a Palette 3 MCFC generated file to be displayed on the palette LCD.
 
 
 ##
@@ -243,7 +244,9 @@ P2pp should be extracted to your C: drive for simplicity
 ```
 C:\p2pp\p2pp.exe;
 ```
+
 ***
+
 - [ ]  Be sure to Save all other your profile within Prusa Slicer. Best to name them Palette <Model type> <printer name>
        This will keep everything organized.
        e.g.
